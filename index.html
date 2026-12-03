@@ -4,15 +4,231 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>PhoneBox</title>
-</head>
-<body>
-    <h1>Welcome to PhoneBox</h1>
-    <p>Official PhoneBox application website.</p>
 
-    <h2>Legal Information</h2>
-    <a href="terms.html">Terms of Service</a>
+    <title>PhoneBox | Connect Your Phone to Your PC</title>
+
+    <meta name="description" content="PhoneBox is a personal phone-to-PC companion project with local Wi-Fi connectivity and Discord integration.">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #0b0d17;
+            color: #ffffff;
+            line-height: 1.6;
+        }
+
+        header {
+            padding: 24px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #25283a;
+        }
+
+        .logo {
+            font-size: 25px;
+            font-weight: bold;
+            color: #8b7cff;
+        }
+
+        nav a {
+            color: #b8bad0;
+            text-decoration: none;
+            margin-left: 25px;
+        }
+
+        nav a:hover {
+            color: #ffffff;
+        }
+
+        .hero {
+            min-height: 75vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 60px 20px;
+            background: radial-gradient(
+                circle at center,
+                #24204b 0%,
+                #0b0d17 65%
+            );
+        }
+
+        .hero h1 {
+            font-size: clamp(42px, 7vw, 72px);
+            margin-bottom: 20px;
+        }
+
+        .hero h1 span {
+            color: #9585ff;
+        }
+
+        .hero p {
+            color: #b8bad0;
+            max-width: 650px;
+            font-size: 18px;
+            margin-bottom: 30px;
+        }
+
+        .button {
+            display: inline-block;
+            background: #7563ed;
+            color: white;
+            padding: 13px 28px;
+            border-radius: 9px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.2s;
+        }
+
+        .button:hover {
+            background: #927fff;
+            transform: translateY(-2px);
+        }
+
+        .features {
+            padding: 70px 8%;
+            text-align: center;
+        }
+
+        .features h2 {
+            font-size: 34px;
+            margin-bottom: 40px;
+        }
+
+        .feature-grid {
+            display: grid;
+            grid-template-columns:
+                repeat(auto-fit, minmax(220px, 1fr));
+            gap: 22px;
+        }
+
+        .feature {
+            background: #151827;
+            border: 1px solid #292d43;
+            padding: 30px;
+            border-radius: 14px;
+            text-align: left;
+        }
+
+        .feature h3 {
+            color: #a294ff;
+            margin-bottom: 12px;
+        }
+
+        .feature p {
+            color: #b8bad0;
+        }
+
+        footer {
+            border-top: 1px solid #25283a;
+            padding: 30px 8%;
+            text-align: center;
+            color: #85889e;
+        }
+
+        footer a {
+            color: #a294ff;
+            text-decoration: none;
+            margin: 0 10px;
+        }
+
+        @media (max-width: 600px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav a {
+                margin: 0 8px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">PhoneBox</div>
+
+    <nav>
+        <a href="#features">Features</a>
+        <a href="terms.html">Terms</a>
+        <a href="privacy.html">Privacy</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Your Phone.<br><span>Your PC.</span></h1>
+
+    <p>
+        Meet PhoneBox, a personal project designed
+        to connect your Android phone and Windows PC
+        through your local Wi-Fi network, with Discord
+        integration in development.
+    </p>
+
+    <a href="#features" class="button">
+        Explore PhoneBox
+    </a>
+</section>
+
+<section class="features" id="features">
+
+    <h2>What is PhoneBox?</h2>
+
+    <div class="feature-grid">
+
+        <div class="feature">
+            <h3>Phone to PC</h3>
+            <p>
+                Connect your Android phone and Windows
+                computer through your local Wi-Fi network.
+            </p>
+        </div>
+
+        <div class="feature">
+            <h3>Discord Integration</h3>
+            <p>
+                Discord integration is being developed
+                to bring supported Discord features
+                into the PhoneBox experience.
+            </p>
+        </div>
+
+        <div class="feature">
+            <h3>One Connected Experience</h3>
+            <p>
+                A personal project exploring ways
+                to make communication between your
+                phone and computer easier.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<footer>
+    <p>PhoneBox — A personal development project.</p>
+
     <br>
+
+    <a href="terms.html">Terms of Service</a>
     <a href="privacy.html">Privacy Policy</a>
+
+    <p style="margin-top: 15px;">
+        © 2026 PhoneBox
+    </p>
+</footer>
+
 </body>
 </html>
